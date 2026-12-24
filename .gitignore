@@ -1,0 +1,26 @@
+# Secrets & credentials
+.env
+.env.*
+*.key
+*.pem
+*.pfx
+wp-config.php
+.agents/rules/project-testing.md
+
+# Python cache & virtual environments
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+# Node / runtime / generated media outputs
+node_modules/
+output/
+tmp/
+scratch/
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+*.swp
